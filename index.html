@@ -60,6 +60,423 @@
       <li><a href="lab.html">Lab &amp; Diagnostics</a></li>
       <li><a href="pharmacy.html">Pharmacy</a></li>
       <li><a href="blog/">Blog</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://wa.me/923356733777" class="btn btn-gold btn-sm" target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="home">
+  <div class="hero-bg-slide active" style="background-image:url('images/image1.png')"></div>
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--gold-light)">Main Jinnah Road, Karachi</span>
+      <h1>Expert care. <em>Visible results.</em></h1>
+      <p>A multi-specialty medical & diagnostic centre — dental, aesthetics, diagnostics, orthopedics, and more, all under one roof. Consultants across every department, a full in-house pharmacy, and same-building diagnostics.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/923356733777" class="btn btn-gold" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a href="#departments" class="btn btn-outline">View Departments</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>13+</strong><span>Consultant Doctors</span></div>
+        <div><strong>10+</strong><span>Departments</span></div>
+        <div><strong>Daily</strong><span>Pharmacy Access</span></div>
+      </div>
+    </div>
+    <div class="hero-aside">
+      <div class="hero-card">
+        <h3>Today at YMDC</h3>
+        <ul class="hero-list">
+          <li><span>Pharmacy & General Store</span><span>9:00am – 10:00pm</span></li>
+          <li><span>Dental & Aesthetics</span><span>1:00pm – 9:00pm</span></li>
+          <li><span>Diagnostics & Lab</span><span>9:30am – 9:00pm</span></li>
+          <li><span>General Consultation</span><span>10:00am – 9:30pm</span></li>
+        </ul>
+        <a href="#doctors" style="display:block;margin-top:20px;font-size:0.85rem;color:var(--gold-light);font-weight:700;">See full doctor schedule →</a>
+      </div>
+      <div class="hero-card find-doctor">
+        <label class="find-doctor-label" for="doctorSelect">Find a Doctor</label>
+        <div class="find-doctor-row">
+          <select id="doctorSelect" aria-label="Select a doctor">
+            <option value="">--Please Select--</option>
+          </select>
+          <button type="button" class="btn btn-gold btn-sm" id="doctorSearchBtn">Search</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== PROMOTIONS (moved up, carousel) ===== -->
+<section id="promotions" class="bg-navy">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--gold-light)">Limited-time</span>
+      <h2>Current Promotions</h2>
+      <p>Offers below are seasonal — confirm current pricing via WhatsApp before booking.</p>
+    </div>
+    <div class="promo-carousel-wrap">
+      <div class="promo-carousel" id="promoCarousel">
+        <div class="promo-card">
+          <span class="eyebrow" style="color:var(--gold-light)">Combo Offer</span>
+          <h3>Dental Scaling + Hydrafacial</h3>
+          <div class="price">Rs. 8,000</div>
+          <p class="note">Combined dental scaling and Hydrafacial session.</p>
+        </div>
+        <div class="promo-card">
+          <span class="eyebrow" style="color:var(--gold-light)">Aesthetic</span>
+          <h3>Whitening Drip</h3>
+          <div class="price">Rs. 6,000</div>
+          <p class="note">Per session, glutathione whitening infusion.</p>
+        </div>
+        <div class="promo-card">
+          <span class="eyebrow" style="color:var(--gold-light)">Book Today</span>
+          <h3>New Patient Consultation</h3>
+          <div class="price">Ask Us</div>
+          <p class="note">Message us on WhatsApp for current new-patient offers.</p>
+        </div>
+      </div>
+      <div class="carousel-arrows">
+        <button class="carousel-arrow" onclick="scrollCarousel('promoCarousel', -1)" aria-label="Previous offer">←</button>
+        <button class="carousel-arrow" onclick="scrollCarousel('promoCarousel', 1)" aria-label="Next offer">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LAB BANNER ===== -->
+<div class="site-banner">
+  <div class="container site-banner-inner">
+    <p>Need a lab test, ultrasound, or eye exam? <a href="lab.html">Search our full diagnostics catalog →</a></p>
+  </div>
+</div>
+
+<!-- ===== DEPARTMENTS (clickable cards → modal) ===== -->
+<section id="departments" class="bg-photo-light">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">What we treat</span>
+      <h2>Departments & Services</h2>
+      <p>Consultant specialists across ten-plus departments, seeing patients at the same physical location. Tap a department for doctor availability.</p>
+    </div>
+    <div class="dept-grid" id="deptGrid"><!-- populated by JS from DEPARTMENTS data --></div>
+  </div>
+</section>
+
+<!-- ===== PROSTHETICS FEATURE ===== -->
+<section id="prosthetics" style="background:var(--white);">
+  <div class="container feature-split">
+    <div>
+      <span class="tag">Featured Service</span>
+      <h2>Prosthetics & Orthotics</h2>
+      <p>Custom-fitted below-knee and above-knee prosthetics, AFOs (Ankle-Foot Orthoses), and cosmetic-covered solutions — built by certified technicians for patients of all ages.</p>
+      <ul class="feature-checks">
+        <li>Below-knee & above-knee prosthetic limbs</li>
+        <li>Ankle-Foot Orthosis (AFO) fitting</li>
+        <li>Cosmetic-covered prosthetic options</li>
+        <li>Custom fitting by certified technicians</li>
+        <li>Care for patients of all ages</li>
+      </ul>
+      <a href="https://wa.me/923356733777?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Prosthetics%20%26%20Orthotics" class="btn btn-navy" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+    </div>
+    <div class="prosthetics-carousel-wrap">
+      <div class="prosthetics-carousel" id="prostheticsCarousel">
+        <div class="prosthetics-slide" style="background-image:url('images/prosthetics-1.jpg')"></div>
+        <div class="prosthetics-slide" style="background-image:url('images/prosthetics-2.jpg')"></div>
+        <div class="prosthetics-slide" style="background-image:url('images/prosthetics-3.jpg')"></div>
+        <div class="prosthetics-slide" style="background-image:url('images/prosthetics-4.jpg')"></div>
+        <div class="prosthetics-slide" style="background-image:url('images/prosthetics-5.jpg')"></div>
+      </div>
+      <div class="carousel-arrows">
+        <button class="carousel-arrow" onclick="scrollCarousel('prostheticsCarousel', -1)" aria-label="Previous photo">←</button>
+        <button class="carousel-arrow" onclick="scrollCarousel('prostheticsCarousel', 1)" aria-label="Next photo">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DOCTORS ===== -->
+<section id="doctors" class="bg-navy bg-photo">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--gold-light)">Our consultants</span>
+      <h2>Meet Our Doctors</h2>
+      <p>13 consultant specialists, available across the week. Confirm exact slots via WhatsApp before visiting.</p>
+    </div>
+
+    <div class="doctor-group">
+      <h3>Dental & Aesthetics</h3>
+      <div class="doctor-grid">
+        <div class="doctor-card" data-doctor="Dr. Yusra Ali">
+          <h4>Dr. Yusra Ali</h4>
+          <p class="qual">BDS — Paediatric Dentist & Aesthetic Practitioner</p>
+          <p class="avail">Mon–Sat, 1:00pm – 9:00pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Dr. Ali Moiz">
+          <h4>Dr. Ali Moiz</h4>
+          <p class="qual">BDS, Dental Surgeon</p>
+          <p class="avail">Mon–Sat, 1:00pm – 9:00pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Dr. Salman Ali Ahmad">
+          <h4>Dr. Salman Ali Ahmad</h4>
+          <p class="qual">MBBS, PAADS Certified Aesthetic Consultant & General Physician</p>
+          <p class="avail">Mon–Fri, 3:30pm – 6:00pm</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="doctor-group">
+      <h3>Women's Health</h3>
+      <div class="doctor-grid">
+        <div class="doctor-card" data-doctor="Dr. Aneela Shaikh">
+          <h4>Dr. Aneela Shaikh</h4>
+          <p class="qual">MBBS, MCPS, Gynaecologist & Sonologist</p>
+          <p class="avail">Mon–Sat, 3:00pm – 5:00pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Dr. Mahjabeen Suhail">
+          <h4>Dr. Mahjabeen Suhail</h4>
+          <p class="qual">MBBS, RMP, Gynaecologist & General Physician</p>
+          <p class="avail">Mon–Sat, 9:30am – 12:30pm</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="doctor-group">
+      <h3>General & Family Medicine / ENT</h3>
+      <div class="doctor-grid">
+        <div class="doctor-card" data-doctor="Dr. A.J. Panhwar">
+          <h4>Dr. A.J. Panhwar</h4>
+          <p class="qual">MBBS, Family Physician</p>
+          <p class="avail">Mon–Sat, 10:00am – 1:00pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Dr. Anwer Majeed">
+          <h4>Dr. Anwer Majeed</h4>
+          <p class="qual">DLO, MCPS, ENT Surgeon</p>
+          <p class="avail">Mon–Sat, 6:30pm – 9:30pm</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="doctor-group">
+      <h3>Orthopedics & Physiotherapy</h3>
+      <div class="doctor-grid">
+        <div class="doctor-card" data-doctor="Dr. Sheikh Imran">
+          <h4>Dr. Sheikh Imran</h4>
+          <p class="qual">FCPS, Orthopaedic Surgeon</p>
+          <p class="avail">Mon, Wed & Fri, 6:30pm – 7:30pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Dr. Rashid Ali Chandio">
+          <h4>Dr. Rashid Ali Chandio</h4>
+          <p class="qual">DPT, MSK, Manual & Sports Therapy (Physiotherapist)</p>
+          <p class="avail">Mon–Sat, 5:00pm – 10:00pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Dr. Hafiza Sundas">
+          <h4>Dr. Hafiza Sundas</h4>
+          <p class="qual">DPT, Rehab & MT Specialist</p>
+          <p class="avail">Mon–Sat, 5:00pm – 10:00pm</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="doctor-group">
+      <h3>Diagnostics & Eye Care</h3>
+      <div class="doctor-grid">
+        <div class="doctor-card" data-doctor="Dr. Tara Chand">
+          <h4>Dr. Tara Chand</h4>
+          <p class="qual">MBBS, Sonologist</p>
+          <p class="avail">Mon–Sat, 6:00pm – 9:00pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Farrukh">
+          <h4>Farrukh</h4>
+          <p class="qual">Optometrist</p>
+          <p class="avail">Mon–Sat, 1:00pm – 3:00pm</p>
+        </div>
+        <div class="doctor-card" data-doctor="Dr. Maqbool Hussain">
+          <h4>Dr. Maqbool Hussain</h4>
+          <p class="qual">Eye Surgeon</p>
+          <p class="avail">Tuesday, 6:00pm – 8:00pm</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PHARMACY ===== -->
+<section id="pharmacy">
+  <div class="container">
+    <div class="pharmacy-strip">
+      <div>
+        <h3>Yaseen Medical & General Store</h3>
+        <p>OTC & prescription medicines, plus everyday essentials — right in the same building as YMDC.</p>
+        <a href="pharmacy.html" class="btn btn-navy btn-sm" style="margin-top:18px;">Browse pharmacy stock →</a>
+      </div>
+      <div class="pharmacy-hours">
+        9:00am – 10:00pm
+        <span>Open Daily</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST / PATIENT INFO ===== -->
+<section class="bg-navy">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--gold-light)">Patient rights</span>
+      <h2>Standards You Can Trust</h2>
+      <p>YMDC follows Sindh Healthcare Commission (SHCC) Service Delivery Standards.</p>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-card"><div class="num">01</div><p>Informed consent before every treatment</p></div>
+      <div class="trust-card"><div class="num">02</div><p>Right to access your medical records</p></div>
+      <div class="trust-card"><div class="num">03</div><p>Transparent, upfront cost communication</p></div>
+      <div class="trust-card"><div class="num">04</div><p>Clear, accessible complaint process</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOG PREVIEW ===== -->
+<section id="blog-preview">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">From the clinic</span>
+      <h2>Health Guides & Updates</h2>
+      <p>Practical, doctor-informed guides — dental care, aesthetics, and diagnostics explained simply.</p>
+    </div>
+    <div class="blog-grid">
+      <a href="blog/posts/dental-scaling-guide.html" class="blog-card">
+        <div class="thumb">Dental Scaling: What to Expect</div>
+        <div class="body">
+          <span class="cat">Dental</span>
+          <h3>Dental Scaling: What to Expect & Why It Matters</h3>
+          <p>A plain-language guide to scaling, how often you need it, and what happens during the visit.</p>
+          <span class="read-more">Read guide →</span>
+        </div>
+      </a>
+      <a href="blog/posts/hydrafacial-vs-whitening-drip.html" class="blog-card">
+        <div class="thumb">Hydrafacial vs. Whitening Drip</div>
+        <div class="body">
+          <span class="cat">Aesthetics</span>
+          <h3>Hydrafacial vs. Whitening Drip: Which Is Right for You?</h3>
+          <p>Both are popular at YMDC — here's how to tell which aesthetic treatment you actually need.</p>
+          <span class="read-more">Read guide →</span>
+        </div>
+      </a>
+      <a href="blog/posts/prosthetic-limb-first-timer-guide.html" class="blog-card">
+        <div class="thumb">Getting Fitted for a Prosthetic Limb</div>
+        <div class="body">
+          <span class="cat">Prosthetics</span>
+          <h3>Getting Fitted for a Prosthetic Limb: A First-Timer's Guide</h3>
+          <p>What the prosthetic fitting process looks like, step by step — from consultation to ongoing care.</p>
+          <span class="read-more">Read guide →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT / FOOTER ===== -->
+<section id="contact" class="bg-navy">
+  <div class="container contact-wrap">
+    <div class="contact-block">
+      <span class="eyebrow" style="color:var(--gold-light)">Get in touch</span>
+      <h3 style="font-family:var(--font-display);font-size:1.8rem;margin-bottom:16px;">Visit or book online</h3>
+      <ul class="contact-list">
+        <li><div><strong>Address</strong>Ground Floor, ZUDA Classic Apartments, Plot No. 306, Cosmopolitan Housing Society, Jamshed Quarters, Near Mazar-e-Quaid-e-Azam, Adjacent to "be" Petrol Pump, Main M.A. Jinnah Road, Karachi</div></li>
+        <li><div><strong>Phone / WhatsApp</strong><a href="tel:+923356733777">0335-6733777</a></div></li>
+        <li><div><strong>Email</strong><a href="mailto:YMDC.Karachi@gmail.com">YMDC.Karachi@gmail.com</a></div></li>
+        <li><div><strong>Hours</strong>Daily, roughly 9:00am – 10:00pm — individual doctor availability varies, confirm via WhatsApp</div></li>
+      </ul>
+      <a href="https://wa.me/923356733777" class="btn btn-navy" target="_blank" rel="noopener" style="margin-top:26px;">Book on WhatsApp</a>
+    </div>
+    <div class="map-embed">
+      <iframe src="https://www.google.com/maps?q=24.8784821,67.039068&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    &copy; <span id="year"></span> Yaseen Medical & Diagnostic Centre. All rights reserved. · <a href="blog/">Blog</a>
+  </div>
+</footer>
+
+<a href="https://wa.me/923356733777" class="wa-float" target="_blank" rel="noopener" aria-label="Book on WhatsApp">WA</a>
+
+<!-- Department Modal -->
+<div class="dept-modal-overlay" id="deptModalOverlay" onclick="if(event.target===this) closeDept()">
+  <div class="dept-modal" id="deptModalContent"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Primary SEO -->
+<title>YMDC — Yaseen Medical & Diagnostic Centre | Multi-Specialty Clinic in Karachi</title>
+<meta name="description" content="YMDC is a multi-specialty medical & diagnostic centre on Main Jinnah Road, Karachi — dental, aesthetics, gynaecology, ENT, orthopedics, prosthetics & orthotics, diagnostics, physiotherapy, and an in-house pharmacy, all under one roof.">
+<meta name="keywords" content="YMDC, Yaseen Medical Diagnostic Centre, dental clinic Karachi, diagnostic centre Jinnah Road, prosthetics Karachi, aesthetic clinic Karachi, gynaecologist Karachi, ENT Karachi">
+<link rel="canonical" href="https://ymdc.pk/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="YMDC — Yaseen Medical & Diagnostic Centre">
+<meta property="og:description" content="Multi-specialty medical & diagnostic centre in Karachi — dental, aesthetics, diagnostics, prosthetics & orthotics, and more, all under one roof.">
+<meta property="og:url" content="https://ymdc.pk/">
+<meta property="og:image" content="https://ymdc.pk/images/logo.png">
+<meta property="og:locale" content="en_PK">
+
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Yaseen Medical & Diagnostic Centre (YMDC)",
+  "image": "https://ymdc.pk/images/logo.png",
+  "url": "https://ymdc.pk/",
+  "telephone": "+92-335-6733777",
+  "email": "YMDC.Karachi@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ground Floor, ZUDA Classic Apartments, Plot No. 306, Cosmopolitan Housing Society, Jamshed Quarters, Near Mazar-e-Quaid-e-Azam, Adjacent to 'be' Petrol Pump, Main M. A. Jinnah Road",
+    "addressLocality": "Karachi",
+    "addressCountry": "PK"
+  },
+  "openingHours": "Mo-Sa 09:00-22:00",
+  "medicalSpecialty": ["Dentistry","Gynecology","Otolaryngologic","Pediatric","Orthopedic","Radiography","PhysicalTherapy"],
+  "priceRange": "$$"
+}
+</script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <img src="images/logo.png" alt="YMDC — Yaseen Medical & Diagnostic Centre logo">
+      YMDC
+    </a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="#promotions">Offers</a></li>
+      <li><a href="#departments">Departments</a></li>
+      <li><a href="#doctors">Doctors</a></li>
+      <li><a href="#prosthetics">Prosthetics</a></li>
+      <li><a href="lab.html">Lab &amp; Diagnostics</a></li>
+      <li><a href="pharmacy.html">Pharmacy</a></li>
+      <li><a href="blog/">Blog</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-cta">
