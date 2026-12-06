@@ -1,89 +1,198 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Careers | Yaseen Medical & Diagnostic Centre</title>
 <meta name="description" content="Join Yaseen Medical & Diagnostic Centre, Karachi. Open position: Floor Manager.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="stylesheet" href="css/style.css">
 <style>
-:root{--navy:#1A0A6E;--red:#B22222;--bg:#f4f4f9;--ink:#1c1c2b;--mut:#5a5a6e}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{background:var(--navy);color:#fff;padding:18px 16px;border-bottom:4px solid var(--red)}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}header .wrap{padding:0}
-header b{font-size:18px;letter-spacing:.3px}header span{display:block;font-size:13px;opacity:.85}
-.card{background:#fff;border-radius:12px;padding:20px;margin:16px 0;box-shadow:0 1px 3px rgba(26,10,110,.08)}
-h1{color:var(--navy);font-size:26px;margin:.2em 0}h2{color:var(--navy);font-size:18px;margin:1.2em 0 .4em}
-.tag{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
-.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.meta div{background:var(--bg);padding:10px 12px;border-radius:8px;font-size:14px}.meta small{display:block;color:var(--mut)}
-ul{padding-left:20px;margin:.3em 0}li{margin:3px 0}
-label{display:block;font-weight:600;font-size:14px;margin:16px 0 5px}label i{color:var(--red);font-style:normal}
-input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1.5px solid #cfcfe0;border-radius:8px;background:#fff}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy)}
-textarea{min-height:100px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-button{margin-top:22px;width:100%;background:var(--red);color:#fff;border:0;border-radius:10px;font:inherit;font-weight:700;font-size:16px;padding:14px;cursor:pointer}
-button:disabled{opacity:.6;cursor:wait}.hint{font-size:12.5px;color:var(--mut);margin-top:4px}
-.err{color:var(--red);font-size:14px;margin-top:12px;display:none}.ok{display:none;text-align:center;padding:30px 10px}.ok h2{font-size:22px}
+.nav-links a.active{color:var(--navy)}
+.nav-links a.active::after{width:100%}
+.c-hero{position:relative;padding:150px 0 150px;background:linear-gradient(180deg,var(--navy-deep) 0%,var(--navy) 100%);color:#fff;overflow:hidden}
+.c-hero .hero-bg-slide{opacity:.28}
+.c-hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(circle at 70% 20%,black,transparent 70%);z-index:1}
+.c-hero .container{position:relative;z-index:2}
+.c-tag{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;padding:6px 14px;border-radius:99px}
+.c-tag i{width:7px;height:7px;border-radius:50%;background:#fff;display:block;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.c-hero h1{color:#fff;font-size:clamp(2.6rem,5vw,4rem);line-height:1.05;font-weight:600;margin:18px 0 14px}
+.c-hero p{max-width:620px;color:rgba(255,255,255,.88);font-size:1.08rem}
+.c-hero .btn{margin-top:26px}
+.facts{position:relative;z-index:5;margin-top:-86px;padding:0}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fact{background:#fff;border:var(--border);border-radius:12px;padding:18px 20px;box-shadow:0 10px 30px rgba(18,7,76,.12)}
+.fact small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.fact b{display:block;font-size:.98rem;color:var(--navy);line-height:1.35;font-weight:700}
+.c-main{padding:40px 0 80px}
+.c-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:28px;align-items:start}
+.panel{background:#fff;border:var(--border);border-radius:14px;padding:26px 28px;box-shadow:0 6px 22px rgba(18,7,76,.06);margin-bottom:20px}
+.panel-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.ico{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(26,10,110,.07);display:grid;place-items:center;color:var(--navy)}
+.ico svg{width:22px;height:22px}
+.panel h2{font-size:1.35rem;margin:0}
+.panel ul{margin:0;padding:0;list-style:none}
+.panel li{position:relative;padding:9px 0 9px 28px;border-bottom:1px dashed rgba(26,10,110,.12);font-size:.98rem}
+.panel li:last-child{border-bottom:0}
+.panel li::before{content:'';position:absolute;left:2px;top:15px;width:14px;height:14px;border-radius:50%;background:rgba(178,34,34,.12);box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 8px var(--red)}
+.apply{position:relative}
+.apply-card{background:#fff;border:var(--border);border-radius:16px;box-shadow:0 18px 50px rgba(18,7,76,.14);overflow:hidden}
+.apply-top{background:linear-gradient(135deg,var(--navy-deep),var(--navy));color:#fff;padding:22px 28px}
+.apply-top h2{color:#fff;font-size:1.5rem;margin:0}
+.apply-top span{display:block;font-size:.85rem;color:rgba(255,255,255,.78);margin-top:4px}
+.apply-body{padding:6px 28px 28px}
+.step{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:22px 0 2px;display:flex;align-items:center;gap:10px}
+.step::after{content:'';flex:1;height:1px;background:rgba(26,10,110,.12)}
+label{display:block;font-weight:700;font-size:.85rem;margin:14px 0 6px;color:var(--ink)}
+label i{color:var(--red);font-style:normal}
+input,select,textarea{width:100%;font:inherit;font-size:.95rem;padding:11px 13px;border:1.5px solid rgba(26,10,110,.18);border-radius:8px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(26,10,110,.1)}
+textarea{min-height:100px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .hp{position:absolute;left:-9999px}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 16px 30px}
-@media(max-width:520px){.row,.meta{grid-template-columns:1fr}}
-</style></head><body>
-<header><div class="wrap"><b>YASEEN MEDICAL & DIAGNOSTIC CENTRE</b><span>Careers · Karachi</span></div></header>
-<main class="wrap">
-<section class="card">
-<span class="tag">NOW HIRING · URGENT</span>
-<h1>Floor Manager</h1>
-<div class="meta">
-<div><small>Timings</small>Mon–Sat, 10:00 AM – 10:00 PM</div>
-<div><small>Salary</small><span id="sal"></span></div>
-<div><small>Location</small>Ground Floor, ZUDA Classic Apartments, MA Jinnah Road, Karachi</div>
-<div><small>Type</small>Full-time, on-site</div></div>
-<p>We're looking for a responsible, hands-on Floor Manager to run the daily floor at our centre.</p>
-<h2>Salary &amp; incentives</h2><ul><li><b>PKR 50,000</b> base salary per month</li><li><b>Plus incentives:</b> PKR 5,000 (5%) for every PKR 100,000 achieved above an achievable, realistic target</li><li>Targets are explained at joining</li></ul>
-<h2>Your responsibilities</h2><ul>
+.hint{font-size:.78rem;color:var(--grey);margin-top:5px}
+.err{color:var(--red);font-size:.88rem;margin-top:14px;display:none;font-weight:600}
+.submit{margin-top:22px;width:100%;justify-content:center;font-size:1rem;padding:15px;background:var(--red);border-color:var(--red);color:#fff}
+.submit:hover{background:#9c1c1c;border-color:#9c1c1c}
+.submit:disabled{opacity:.6;cursor:wait}
+.ok{display:none;text-align:center;padding:50px 28px}
+.ok .tick{width:64px;height:64px;border-radius:50%;background:rgba(26,10,110,.07);display:grid;place-items:center;margin:0 auto 14px;color:var(--navy)}
+.ok h2{font-size:1.6rem}
+.back-bar{text-align:center;padding:0 0 26px;font-size:.9rem}
+.back-bar a{color:var(--navy);font-weight:700}
+@media(max-width:1000px){.facts-grid{grid-template-columns:1fr 1fr}.c-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.c-hero{padding:120px 0 130px}.facts-grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}.panel,.apply-body{padding-left:20px;padding-right:20px}.apply-top{padding:20px}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html#home" class="brand">
+      <img src="images/logo.png" alt="YMDC — Yaseen Medical & Diagnostic Centre logo">
+      YMDC
+    </a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html#promotions">Offers</a></li>
+      <li><a href="index.html#departments">Departments</a></li>
+      <li><a href="index.html#doctors">Doctors</a></li>
+      <li><a href="index.html#prosthetics">Prosthetics</a></li>
+      <li><a href="lab.html">Lab &amp; Diagnostics</a></li>
+      <li><a href="pharmacy.html">Pharmacy</a></li>
+      <li><a href="blog/">Blog</a></li>
+      <li><a href="careers.html" class="active">Careers</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://wa.me/923356733777" class="btn btn-gold btn-sm" target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<header class="c-hero">
+  <div class="hero-bg-slide active" style="background-image:url('images/image2.png')"></div>
+  <div class="container">
+    <span class="c-tag"><i></i>NOW HIRING · URGENT</span>
+    <h1>Floor Manager</h1>
+    <p>We're looking for a responsible, hands-on Floor Manager to run the daily floor at our centre.</p>
+    <a href="#apply" class="btn btn-gold">Apply now</a>
+  </div>
+</header>
+
+<section class="facts">
+  <div class="container">
+    <div class="facts-grid">
+      <div class="fact"><small>Timings</small><b>Mon–Sat, 10:00 AM – 10:00 PM</b></div>
+      <div class="fact"><small>Salary</small><b id="sal"></b></div>
+      <div class="fact"><small>Location</small><b>Ground Floor, ZUDA Classic Apartments, MA Jinnah Road, Karachi</b></div>
+      <div class="fact"><small>Type</small><b>Full-time, on-site</b></div>
+    </div>
+  </div>
+</section>
+
+<main class="c-main">
+  <div class="container c-grid">
+    <div>
+      <section class="panel">
+        <div class="panel-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 11h20"/><circle cx="16" cy="15" r="1.5"/></svg></div><h2>Salary &amp; incentives</h2></div>
+        <ul><li><b>PKR 50,000</b> base salary per month</li><li><b>Plus incentives:</b> PKR 5,000 (5%) for every PKR 100,000 achieved above an achievable, realistic target</li><li>Targets are explained at joining</li></ul>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div><h2>Your responsibilities</h2></div>
+        <ul>
 <li>Oversee the whole floor and make sure all rooms are clean, stocked and fully equipped</li>
 <li>Check in with doctors and get them what they need</li>
 <li>Look after patients: check on them, handle concerns, keep waiting times smooth</li>
 <li>Monitor the CSR (front desk) and make sure they perform well</li>
 <li>Coordinate between reception, doctors, lab, X-ray and ultrasound</li>
 <li>Report daily to management</li></ul>
-<h2>Who we want</h2><ul>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1"/><path d="M17 11l2 2 4-4"/></svg></div><h2>Who we want</h2></div>
+        <ul>
 <li>Previous experience in a clinic, hospital or diagnostic centre (preferred)</li>
 <li>Strong communication and people skills</li>
 <li>Well-organised, punctual, able to handle pressure</li>
 <li>Comfortable with computer/system use</li>
 <li>Able to commit to the full 10 AM – 10 PM schedule</li></ul>
-</section>
+      </section>
+    </div>
 
-<section class="card" id="formcard">
-<h2 style="margin-top:0">Apply now</h2>
+    <aside class="apply" id="apply">
+      <div class="apply-card" id="formcard">
+        <div class="apply-top"><h2>Apply now</h2><span>Floor Manager · Yaseen Medical &amp; Diagnostic Centre</span></div>
+        <div class="apply-body">
 <form id="f" novalidate>
 <input class="hp" name="website" tabindex="-1" autocomplete="off">
+<div class="step">Your details</div>
 <label>Full name <i>*</i></label><input name="full_name" required autocomplete="name">
 <div class="row"><div><label>WhatsApp / phone <i>*</i></label><input name="phone" type="tel" inputmode="tel" required placeholder="03XX-XXXXXXX"></div>
 <div><label>Age <i>*</i></label><input name="age" type="number" min="18" max="70" inputmode="numeric" required></div></div>
 <div class="row"><div><label>Gender <i>*</i></label><select name="gender" required><option value="">Select</option><option>Male</option><option>Female</option></select></div>
 <div><label>Area you live in <i>*</i></label><input name="area" required placeholder="e.g. Gulshan, Saddar"></div></div>
 
+<div class="step">Experience</div>
 <label>Years of relevant experience (clinic / hospital / diagnostic centre) <i>*</i></label>
 <input name="experience_years" type="number" min="0" max="40" step="0.5" inputmode="decimal" required placeholder="0 if none">
 <label>Last job title and employer <i>*</i></label><input name="last_job" required placeholder="e.g. Floor Supervisor, ABC Hospital">
 <div class="row"><div><label>Have you managed a team? <i>*</i></label><select name="managed_team" required><option value="">Select</option><option>Yes</option><option>No</option></select></div>
 <div><label>Team size (if yes)</label><input name="team_size" placeholder="e.g. 8 people"></div></div>
 
+<div class="step">Salary &amp; availability</div>
 <label>Salary for this role: <b id="sal2"></b>. Is this acceptable? <i>*</i></label>
 <select name="salary_ok" required><option value="">Select</option><option>Yes, acceptable</option><option>Negotiable</option><option>No, I expect more</option></select>
 <label>Your expected salary (PKR) <i>*</i></label><input name="expected_salary" required inputmode="numeric" placeholder="e.g. 60,000">
 <label>Can you work Mon–Sat, 10 AM – 10 PM? <i>*</i></label>
 <select name="timings_ok" required><option value="">Select</option><option>Yes</option><option>Need some flexibility</option><option>No</option></select>
 <label>Earliest joining date <i>*</i></label><input name="joining" required placeholder="e.g. Immediately / 15 December">
+
+<div class="step">About you</div>
 <label>Tell us about yourself and why you fit this role <i>*</i></label>
 <textarea name="about" required placeholder="3–5 lines: your experience, strengths, why you want this job"></textarea>
 <label>Upload your CV <i>*</i></label><input name="cv" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" required>
 <div class="hint">PDF, Word or photo. Max 5 MB.</div>
 <div class="err" id="err"></div>
-<button id="btn" type="submit">Submit application</button>
+<button id="btn" class="btn submit" type="submit">Submit application</button>
 <div class="hint" style="text-align:center;margin-top:10px">We'll contact shortlisted candidates on WhatsApp after review.</div>
 </form>
-<div class="ok" id="ok"><h2>Application received ✔</h2><p>Thank you for your interest in Yaseen Medical & Diagnostic Centre. We'll get back to you after our team reviews your application.</p></div>
-</section></main>
-<footer><a href="/" style="color:#1A0A6E">← Back to ymdc.net</a><br>Yaseen Medical & Diagnostic Centre · 0335-6733777 · Instagram @ymdc62</footer>
+<div class="ok" id="ok"><div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div><h2>Application received</h2><p>Thank you for your interest in Yaseen Medical &amp; Diagnostic Centre. We'll get back to you after our team reviews your application.</p></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="back-bar"><a href="index.html" style="color:var(--gold-light)">← Back to ymdc.net</a></div>
+    &copy; <span id="year"></span> Yaseen Medical &amp; Diagnostic Centre. All rights reserved. · <a href="blog/">Blog</a>
+  </div>
+</footer>
+
+<a href="https://wa.me/923356733777" class="wa-float" target="_blank" rel="noopener" aria-label="Book on WhatsApp">WA</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 <script>
 const SUPABASE_URL = "https://risgijyhedkeziywlrye.supabase.co";
 const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJpc2dpanloZWRrZXppeXdscnllIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODkwNTU5MzMsImV4cCI6MjEwNDYzMTkzM30.JJYEO6FyWrB2Q_7nVF3MeD8yFMT_FK-NGHw8XYWTl8M";
