@@ -222,6 +222,7 @@ f.addEventListener('submit',async e=>{
   row.age=parseInt(d.get('age'))||null;row.experience_years=parseFloat(d.get('experience_years'))||0;
   const ins=await fetch(`${SUPABASE_URL}/rest/v1/job_applications`,{method:'POST',headers:{apikey:SUPABASE_ANON_KEY,Authorization:'Bearer '+SUPABASE_ANON_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(row)});
   if(!ins.ok)throw new Error('insert');
+  try{const b64=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(',')[1]);r.onerror=rej;r.readAsDataURL(file)});fetch('https://script.google.com/macros/s/AKfycbxxYgqyvVJeWpFq65LicpcK7_KZ6br_-fUJohoNNG8G6yQpuub6XV-ENXCojHcuqJAw7w/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({token:'ymdc-careers-2026'},row,{file_name:file.name,file_type:file.type,file_b64:b64}))})}catch(_){}
   f.style.display='none';document.getElementById('ok').style.display='block';window.scrollTo({top:document.getElementById('formcard').offsetTop-20,behavior:'smooth'});
  }catch(x){fail('Something went wrong. Please try again, or send your CV on WhatsApp to 0371-9229632.')}
 });
